@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BedWars Hub - Contact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="bed-loader">
+            <div class="bed"></div>
+            <div class="sword"></div>
+        </div>
+        <p class="loading-text">LOADING...</p>
+    </div>
+
+    <!-- Animated Background -->
+    <div class="background-objects">
+        <div class="cloud cloud1"></div>
+        <div class="cloud cloud2"></div>
+        <div class="cloud cloud3"></div>
+        <div class="floating-block block1"></div>
+        <div class="floating-block block2"></div>
+        <div class="floating-bed bed1"></div>
+        <div class="floating-sword sword1"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="pixel-header">
+        <nav class="nav-container">
+            <div class="logo">BEDWARS HUB</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="servers.html">SERVERS</a></li>
+                <li><a href="contact.html" class="active">CONTACT</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="contact-section">
+            <h1 class="page-title">CONTACT US</h1>
+            
+            <div class="contact-container">
+                <form class="pixel-form">
+                    <div class="form-group">
+                        <label for="name">YOUR NAME</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">EMAIL ADDRESS</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">SUBJECT</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">SELECT TOPIC</option>
+                            <option value="server">Server Suggestion</option>
+                            <option value="bug">Bug Report</option>
+                            <option value="partnership">Partnership</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">MESSAGE</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="pixel-btn green-btn">SEND MESSAGE</button>
+                </form>
+                
+                <div class="contact-info">
+                    <h2>GET IN TOUCH</h2>
+                    <p>Have questions about BedWars? Want to suggest a server? Reach out to us!</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <span class="method-icon">📧</span>
+                            <div>
+                                <h3>EMAIL</h3>
+                                <p>contact@bedwarshub.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <span class="method-icon">💬</span>
+                            <div>
+                                <h3>DISCORD</h3>
+                                <p>discord.gg/bedwarshub</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <span class="method-icon">🐦</span>
+                            <div>
+                                <h3>TWITTER</h3>
+                                <p>@BedWarsHub</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="pixel-footer">
+        <div class="hotbar">
+            <div class="hotbar-slot">
+                <a href="index.html" class="hotbar-item">🏠</a>
+            </div>
+            <div class="hotbar-slot">
+                <a href="about.html" class="hotbar-item">ℹ️</a>
+            </div>
+            <div class="hotbar-slot">
+                <a href="servers.html" class="hotbar-item">🖥️</a>
+            </div>
+            <div class="hotbar-slot">
+                <a href="contact.html" class="hotbar-item active">📧</a>
+            </div>
+        </div>
+        <p>&copy; 2024 BedWars Hub. Not affiliated with Mojang.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
